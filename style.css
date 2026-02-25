@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #e2dfdf;
+}
+
+.style-h1{
+    text-align: center;
+}
+
+.section1{
+    width: 500px;
+    height: 200px;
+    border-radius: 20px;
+    background: #ffff;
+    margin: 20px auto;
+}
+
+.div1{
+    padding: 10px;
+    text-align: center;   
+     
+}
+
+.css-li{
+    text-align: center;
+   list-style: none;
+    font-size: 30px;
+    border-bottom: 1px solid black;
+    
+}
+.css-li button{
+    margin-left: 200px;
+    padding: 10px;
+    background-color: red;
+}
+
